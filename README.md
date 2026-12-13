@@ -1,16 +1,31 @@
-## Hi there 👋
+# Kirill Zubarev
 
-<!--
-**kirra93/kirra93** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Backend Engineer**
 
-Here are some ideas to get you started:
+8+ years of commercial software development experience.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Bachelor's degree in Applied Mathematics and Computer Science.
+
+Focused on solving engineering problems rather than working with a specific technology.
+
+## Engineering focus
+
+- Software architecture & system design
+- Backend development & API integrations
+- Asynchronous data processing
+- Performance optimization
+- Algorithms & automation
+- AI-assisted & agentic software development
+
+## Technology stack
+
+- **Languages:** PHP, Go, TypeScript, JavaScript
+- **Frameworks & runtimes:** Laravel, Node.js, Vue.js, Nuxt
+- **Data:** PostgreSQL, MySQL, Redis
+- **Infrastructure:** Docker, Linux, Git
+
+## Connect
+
+[LinkedIn](https://www.linkedin.com/in/kirill-zubarev-bb8aba169/)
+
+Open to international opportunities.
